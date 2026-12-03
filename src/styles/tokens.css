@@ -1,0 +1,33 @@
+/* Sakura palette — exact values from SakuraDesignLanguage.md */
+:root {
+  --sakura-kiss: #9E4A69;
+  --blossom-blush: #C67C96;
+  --faded-petal: #D6A1B5;
+  --cherry-mist: #E8C8D9;
+  --morning-dew: #CBD8EC;
+
+  --paper: #F8F5F1;
+  --paper-deep: #EEE7E4;
+  --ink: #30252C;
+  --ink-muted: #66545F;
+  --rose-deep: #71334D;
+  --line: #D8C9CE;
+  --white: #FFFFFF;
+  --branch: #5B3A47;
+
+  --font-display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+
+  --container: 1360px;
+  --gutter: clamp(20px, 5vw, 88px);
+  --section-gap: clamp(88px, 11vw, 168px);
+  --radius: 4px;
+
+  /* Motion (Lumina + Sakura) */
+  --ease-editorial: cubic-bezier(.22, 1, .36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 280ms;
+  --duration-reveal: 650ms;
+  --stagger: 90ms;
+}

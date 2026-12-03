@@ -1,0 +1,21 @@
+node_modules
+dist
+.wrangler
+.DS_Store
+# Local-only env overrides
+.env.local
+.env.*.local
+
+# Editor / OS clutter
+.vscode/
+*.log
+
+# Original photos in the repo root (the site uses the copies in public/images/)
+/*.HEIC
+/JACKIE_MAIN.png
+/JACKIE_MAIN_clean.png
+/Jackie_ABTME.png
+
+.env
+.env.*
+!.env.example

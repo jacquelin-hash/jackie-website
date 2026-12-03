@@ -1,0 +1,19 @@
+{
+  "name": "jacquelineguimac-dev",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "images": "node scripts/optimize-images.mjs",
+    "deploy": "npm run build && wrangler deploy",
+    "r2:upload": "node scripts/upload-r2.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.5",
+    "vite": "^8.3.6",
+    "wrangler": "^4.158.0"
+  }
+}

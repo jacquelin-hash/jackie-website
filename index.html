@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jacqueline Guimac — Software Engineer</title>
+  <meta name="description" content="Jacqueline Guimac is a New York software engineer. Projects, work history, and a little about me." />
+  <script>document.documentElement.classList.remove('no-js')</script>
+  <meta name="theme-color" content="#F8F5F1" />
+  <meta property="og:title" content="Jacqueline Guimac — Software Engineer" />
+  <meta property="og:description" content="Projects, work history, and a little about me." />
+  <meta property="og:url" content="https://jacquelineguimac.dev" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/tokens.css" />
+  <link rel="stylesheet" href="/src/styles/base.css" />
+  <link rel="stylesheet" href="/src/styles/sections.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="wordmark" href="#top" aria-label="Jacqueline Guimac, home">JG<span aria-hidden="true">.</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-btn>
+        <span class="sr-only">Menu</span>
+        <span class="menu-btn-bars" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary" data-nav>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 01 — HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <div class="hero-huge" data-sakura-huge aria-hidden="true"></div>
+      <div class="hero-disc" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+
+      <!-- Name is independent of the photo layers: one line, fitted to screen width, always behind the subject -->
+      <h1 class="hero-name" id="hero-name" data-fit-name>
+        <span class="mask"><span class="mask-inner" style="--i:0">Jacqueline</span></span>
+        <span class="mask"><span class="mask-inner" style="--i:1">Guimac</span></span>
+      </h1>
+
+      <div class="hero-photo" data-hero-photo>
+        <img src="%VITE_ASSET_BASE%/images/JACKIE_MAIN_clean.png" alt="Jacqueline smiling with long dark hair, wearing a rose-colored top and a silver necklace" width="2560" height="2560" fetchpriority="high" />
+      </div>
+
+      <div class="hero-petals" data-sakura-petals aria-hidden="true"></div>
+
+      <div class="hero-meta container">
+        <p class="label">Software Engineer <span aria-hidden="true">/</span> New York</p>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="label">Scroll</span><span class="scroll-cue-line" aria-hidden="true"></span></a>
+    </section>
+
+    <!-- 02 — ABOUT (text is verbatim; do not modify) -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <span class="backdrop-word" aria-hidden="true">About</span>
+      <div class="container about-grid">
+        <div class="about-side">
+          <p class="label section-index"><span>01</span> About me</p>
+          <h2 id="about-title" class="sr-only">About me</h2>
+          <figure class="about-photo" data-about-photo>
+            <div class="about-frame">
+              <span class="frame-backing" aria-hidden="true"></span>
+              <div class="frame-mat">
+                <div class="frame-window">
+                  <img src="%VITE_ASSET_BASE%/images/Jackie_ABTME.png" alt="Jacqueline standing under pink cherry blossom trees in a park, next to a fluffy golden dog" width="1200" height="1600" loading="lazy" decoding="async" />
+                </div>
+              </div>
+              <span class="crop crop--tl" aria-hidden="true"></span>
+              <span class="crop crop--tr" aria-hidden="true"></span>
+              <span class="crop crop--bl" aria-hidden="true"></span>
+              <span class="crop crop--br" aria-hidden="true"></span>
+              <span class="frame-blossom" data-frame-blossom aria-hidden="true"></span>
+            </div>
+            <figcaption class="label frame-caption"><span>Fig. 01</span> Me and Misha at Washington Square Park</figcaption>
+          </figure>
+        </div>
+        <div class="about-copy">
+          <p class="about-hello reveal">Hi, I’m Jacqueline!</p>
+          <p class="reveal">Born and raised in New York, so yes, I walk fast and I have strong opinions about pizza. By day I write software for planes, but that’s all I’ll say about it here. The rest of this site has plenty of tech talk!</p>
+          <p class="reveal">I’ve been figure skating since I was five, which means I’ve spent most of my life falling down and getting back up (literally). I’m also a big traveler. I’ve eaten my way through Italy, gotten lost in Tokyo, hiked around Peru, and stood outside in Alaska at midnight, freezing, just to see the Northern Lights. Totally worth it.</p>
+          <p class="reveal">When I’m not skating or packing a suitcase, I’m probably painting, drawing, or covered in clay and most of my clothes have been covered with paint or clay by the end of it. Haha I love trying new things!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — WORK HISTORY -->
+    <section class="section work" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <p class="label section-index"><span>02</span> Experience</p>
+        <h2 id="work-title" class="section-title">
+          <span class="mask"><span class="mask-inner">Work history</span></span>
+        </h2>
+        <div class="timeline-wrap">
+          <span class="timeline-track" aria-hidden="true"><span class="timeline-fill" data-timeline-fill></span></span>
+          <ol class="timeline" data-timeline></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 — PROJECTS -->
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <span class="backdrop-word backdrop-word--right" aria-hidden="true">Work</span>
+      <div class="container">
+        <p class="label section-index"><span>03</span> Selected projects</p>
+        <h2 id="projects-title" class="section-title">
+          <span class="mask"><span class="mask-inner">Things I’ve built</span></span>
+        </h2>
+        <div class="project-list" data-projects></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 05 — CONTACT / FOOTER -->
+  <footer class="site-footer" id="contact" aria-labelledby="contact-title">
+    <div class="footer-sakura" data-sakura-footer aria-hidden="true"></div>
+    <div class="container footer-inner">
+      <p class="label section-index"><span>04</span> Contact</p>
+      <h2 id="contact-title" class="footer-title">
+        <span class="mask"><span class="mask-inner">Say hi</span></span>
+      </h2>
+      <p class="footer-lead reveal">Questions, collaborations, or just pizza recommendations, my inbox is open.</p>
+      <div class="contact-buttons reveal" data-contact></div>
+      <div class="footer-bottom">
+        <p>© <span data-year></span> Jacqueline Guimac</p>
+        <a class="link" href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
